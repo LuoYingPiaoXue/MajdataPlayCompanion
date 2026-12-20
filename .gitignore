@@ -1,0 +1,30 @@
+# Gradle / Android build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local environment & SDK paths
+local.properties
+*.iml
+.idea/
+
+# Signing keys & secrets (NEVER commit these!)
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+
+# Generated APKs / AABs
+*.apk
+*.aab
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

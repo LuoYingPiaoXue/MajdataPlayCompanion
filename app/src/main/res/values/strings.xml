@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MajdataPlay 伴侣</string>
+    <string name="url_hint">输入网址后按前往…</string>
+    <string name="tab_browser">浏览器</string>
+    <string name="tab_bookmarks">书签</string>
+    <string name="tab_history">记录</string>
+    <string name="tab_settings">设置</string>
+    <string name="btn_grant_permission">去授权</string>
+    <string name="btn_local_import">本地导入</string>
+    <string name="btn_add_bookmark">添加书签</string>
+    <string name="btn_clear_history">清空记录</string>
+    <string name="permission_banner_text">需要“所有文件访问权限”才能自动写入 Documents/MajdataPlay/MaiCharts</string>
+    <string name="empty_bookmarks_hint">还没有书签\n可在浏览器地址栏输入网址，或点击下方按钮添加书签</string>
+    <string name="empty_history_hint">暂无导入记录\n在浏览器下载 .zip / .adx 或使用“本地导入”后将显示在这里</string>
+</resources>
